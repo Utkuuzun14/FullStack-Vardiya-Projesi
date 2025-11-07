@@ -1,0 +1,19 @@
+current directory: /root/Ruby-proje/vendor/bundle/ruby/3.2.0/gems/erb-5.1.1/ext/erb/escape
+/root/.rbenv/versions/3.2.2/bin/ruby extconf.rb
+checking for rb_ext_ractor_safe() in ruby.h... yes
+creating Makefile
+
+current directory: /root/Ruby-proje/vendor/bundle/ruby/3.2.0/gems/erb-5.1.1/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20251104-893-ym6eu3 sitelibdir\=./.gem.20251104-893-ym6eu3 clean
+
+current directory: /root/Ruby-proje/vendor/bundle/ruby/3.2.0/gems/erb-5.1.1/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20251104-893-ym6eu3 sitelibdir\=./.gem.20251104-893-ym6eu3
+compiling escape.c
+linking shared-object erb/escape.so
+
+current directory: /root/Ruby-proje/vendor/bundle/ruby/3.2.0/gems/erb-5.1.1/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20251104-893-ym6eu3 sitelibdir\=./.gem.20251104-893-ym6eu3 install
+/usr/bin/install -c -m 0755 escape.so ./.gem.20251104-893-ym6eu3/erb
+
+current directory: /root/Ruby-proje/vendor/bundle/ruby/3.2.0/gems/erb-5.1.1/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20251104-893-ym6eu3 sitelibdir\=./.gem.20251104-893-ym6eu3 clean

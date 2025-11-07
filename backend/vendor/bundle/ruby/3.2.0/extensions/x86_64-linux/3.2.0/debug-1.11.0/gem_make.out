@@ -1,0 +1,19 @@
+current directory: /root/Ruby-proje/vendor/bundle/ruby/3.2.0/gems/debug-1.11.0/ext/debug
+/root/.rbenv/versions/3.2.2/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /root/Ruby-proje/vendor/bundle/ruby/3.2.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251104-893-vt9f27 sitelibdir\=./.gem.20251104-893-vt9f27 clean
+
+current directory: /root/Ruby-proje/vendor/bundle/ruby/3.2.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251104-893-vt9f27 sitelibdir\=./.gem.20251104-893-vt9f27
+compiling debug.c
+compiling iseq_collector.c
+linking shared-object debug/debug.so
+
+current directory: /root/Ruby-proje/vendor/bundle/ruby/3.2.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251104-893-vt9f27 sitelibdir\=./.gem.20251104-893-vt9f27 install
+/usr/bin/install -c -m 0755 debug.so ./.gem.20251104-893-vt9f27/debug
+
+current directory: /root/Ruby-proje/vendor/bundle/ruby/3.2.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251104-893-vt9f27 sitelibdir\=./.gem.20251104-893-vt9f27 clean

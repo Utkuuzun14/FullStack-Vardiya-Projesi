@@ -1,0 +1,40 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Next.js
+.next/
+out/
+
+# Cypress Test Kalıntıları
+cypress/videos/
+cypress/screenshots/
+cypress/reports/
+cucumber-report.json
+
+# Diğer
+.DS_Store
+*.env.local# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Next.js
+.next/
+out/
+
+# Cypress Test Kalıntıları
+cypress/videos/
+cypress/screenshots/
+cypress/reports/
+cucumber-report.json
+
+# Diğer
+.DS_Store
+*.env.local
+

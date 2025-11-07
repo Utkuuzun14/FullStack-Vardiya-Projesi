@@ -1,0 +1,13 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  name: MyString
+  start_time: 2025-11-07 13:34:06
+  end_time: 2025-11-07 13:34:06
+  event: one
+
+two:
+  name: MyString
+  start_time: 2025-11-07 13:34:06
+  end_time: 2025-11-07 13:34:06
+  event: two

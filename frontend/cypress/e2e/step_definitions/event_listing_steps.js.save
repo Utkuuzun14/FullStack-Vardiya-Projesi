@@ -1,0 +1,7 @@
+ Then } from "@badeball/cypress-cucumber-preprocessor";
+
+Given('kullanıcı anasayfayı ziyaret eder', () => { cy.visit('/');
+});
+
+Then('başlık görünür olmalı', () => { cy.contains('Event Listing').should('be.visible');
+});
